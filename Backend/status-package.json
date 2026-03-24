@@ -1,0 +1,24 @@
+{
+  "name": "backend-status-page",
+  "version": "1.0.0",
+  "description": "Backend server status page for hosting monitoring",
+  "main": "server-status.js",
+  "scripts": {
+    "start": "node server-status.js",
+    "dev": "nodemon server-status.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "keywords": [
+    "backend",
+    "status",
+    "monitoring",
+    "server"
+  ],
+  "author": "",
+  "license": "ISC"
+}
